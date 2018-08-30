@@ -1,5 +1,7 @@
 Button with no background.
+
 ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/wiki_GhostButtonDroid.gif)
+
 GhostButton inherits from AppCompatButton/UIButton.
 ## Customization fields
 
