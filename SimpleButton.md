@@ -1,4 +1,5 @@
 Button with built-in progress state. Customization can be carried out for normal, disabled and pressed state.
+
 ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/wiki_SimpleButtonIos.gif)![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/wiki_SimpleButtonDroid.gif)
 ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/wiki_CTAButtonIos.gif)![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/wiki_CTAButtonDroid.gif)
 
