@@ -4,7 +4,7 @@ It's a label control, that has colored background.
 
 Inherits from AppCompatTextView/UILabel.
 ## Customization fields
-**FontStyleItem FontStyle** - responsible for font customization.
+**[FontStyleItem](../FontStyleItem) FontStyle** - responsible for font customization.
 
 ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)**UIFont Font** - is overridden native property, which is responsible for label's text font.
 
