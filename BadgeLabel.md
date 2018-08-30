@@ -1,4 +1,3 @@
-# BadgeLabel
 It's a label control, that has colored background.
 
 ![Badge Label](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/wiki_BadgeDroid.gif)
