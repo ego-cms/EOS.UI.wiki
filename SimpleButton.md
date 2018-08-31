@@ -2,6 +2,7 @@ Button with built-in progress state. Customization can be carried out for normal
 
 ### iOS
 ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/wiki_SimpleButtonIos.gif)
+
 ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/wiki_CTAButtonIos.gif)
 
 ### Android
