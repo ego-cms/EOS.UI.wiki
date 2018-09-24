@@ -13,3 +13,4 @@
 ## Configurations
 #### [FontStyleItem](../wiki/FontStyleItem)
 #### [Shadow Configuration](../wiki/ShadowConfig)
+#### [CircleMenuItemModel](../wiki/CircleMenuItemModel)
