@@ -15,7 +15,7 @@ Inherits from AppCompatButton/UIButton
 
 ## Customization fields
 
-**[FontStyleItem](../FontStyleItem) FontStyle** -  responsible for font customization.
+**[FontStyleItem](../wiki/FontStyleItem) FontStyle** -  responsible for font customization.
 
 ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)**UIFont Font** - is overridden native property, which is responsible for buttons title font.
 
