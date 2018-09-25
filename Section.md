@@ -6,9 +6,9 @@ Inherits from RecyclerView.ViewHolder/UITableViewHeaderFooterView.
 
 ## Customization fields
 
-**[FontStyleItem](../FontStyleItem) TitleFontStyle** - responsible for font customization for section title.
+**[FontStyleItem](../wiki/FontStyleItem) TitleFontStyle** - responsible for font customization for section title.
 
-**[FontStyleItem](../FontStyleItem) ButtonFontStyle** - responsible for font customization for button.
+**[FontStyleItem](../wiki/FontStyleItem) ButtonFontStyle** - responsible for font customization for button.
 
 **string SectionName** - responsible for title of section name.
 
