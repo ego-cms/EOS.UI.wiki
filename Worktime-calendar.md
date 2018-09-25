@@ -5,11 +5,11 @@ Working week representation in calendar manner.
 Inherits from RecyclerView/UICollectionView.
 ## Customization fields
 
-**[FontStyleItem](../FontStyleItem) DayFontStyle** - responsible for day font customization.
+**[FontStyleItem](../wiki/FontStyleItem) DayFontStyle** - responsible for day font customization.
 
-**[FontStyleItem](../FontStyleItem) TitleFontStyle** - responsible for title font customization.
+**[FontStyleItem](../wiki/FontStyleItem) TitleFontStyle** - responsible for title font customization.
 
-**[FontStyleItem](../FontStyleItem) CurrentDayFontStyle** - responsible for day font customization for current weekday.
+**[FontStyleItem](../wiki/FontStyleItem) CurrentDayFontStyle** - responsible for day font customization for current weekday.
 
 **DayOfWeek WeekStart** - responsible for the first working day.
 
