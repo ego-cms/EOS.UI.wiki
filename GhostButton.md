@@ -5,7 +5,7 @@ Button with no background.
 GhostButton inherits from AppCompatButton/UIButton.
 ## Customization fields
 
-**[FontStyleItem](../FontStyleItem) FontStyle** - responsible for font customization for enabled button state.
+**[FontStyleItem](../wiki/FontStyleItem) FontStyle** - responsible for font customization for enabled button state.
 
 ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)**UIFont Font** - responsible for button's title font.
 
