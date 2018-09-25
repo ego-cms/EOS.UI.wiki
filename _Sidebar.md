@@ -10,6 +10,7 @@
 ## Components
 #### [Work time](../wiki/Worktime-calendar)
 #### [Section](../wiki/Section)
+#### [Circle menu](../wiki/CircleMenu)
 ## Configurations
 #### [FontStyleItem](../wiki/FontStyleItem)
 #### [Shadow Configuration](../wiki/ShadowConfig)
