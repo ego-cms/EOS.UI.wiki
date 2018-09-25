@@ -5,7 +5,7 @@ Input represents customizible text input field, underline and icon.
 Inherited from AppCompatEditText/UITextField
 ## Customization fields
 
-**[FontStyleItem](../FontStyleItem) FontStyle** - this property responsible for font customization for enabled input state.
+**[FontStyleItem](../wiki/FontStyleItem) FontStyle** - this property responsible for font customization for enabled input state.
 
 ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)**UIFont Font** - responsible for text font.
 
