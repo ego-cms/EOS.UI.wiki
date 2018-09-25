@@ -5,7 +5,7 @@ Circle ProgressBar control with percentage underneath.
 Inherits from LinearLayout/UIView.
 ## Customization fields
 
-**[FontStyleItem](../FontStyleItem) FontStyle** - responsible for font customization.
+**[FontStyleItem](../wiki/FontStyleItem) FontStyle** - responsible for font customization.
 
 **int Progress**  - progress percents. Shows progress percentage. Should be fron 0 to 100. After setting 100, shows checkmark icon.
 
