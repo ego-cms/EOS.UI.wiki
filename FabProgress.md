@@ -15,7 +15,7 @@ FabProgress inherits from AppCompatImageButton/UIButton.
 
 **![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIColor ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Color PressedBackgroundColor** - responsible for button's background color in pressed state.
 
-**[ShadowConfig](../ShadowConfig) ShadowConfig** - this property responsible for button's shadow configuration.
+**[ShadowConfig](../wiki/ShadowConfig) ShadowConfig** - this property responsible for button's shadow configuration.
 
 **bool InProgress** - shows status of the control.
 ## Usage
