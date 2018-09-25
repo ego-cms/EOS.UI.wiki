@@ -1,13 +1,11 @@
 Button with built-in progress state. Customization can be carried out for normal, disabled and pressed state.
 
-### iOS
-![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/wiki_SimpleButtonIos.gif)
+### iOS Android
 
-![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/wiki_CTAButtonIos.gif)
-
-### Android
-![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/wiki_SimpleButtonDroid.gif)
-![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/wiki_CTAButtonDroid.gif)
+| iOS | Android |
+:-: | :-:
+![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/wiki_SimpleButtonIos.gif) | ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/wiki_SimpleButtonDroid.gif)
+![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/wiki_CTAButtonIos.gif) | ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/wiki_CTAButtonDroid.gif)
 
 Android implementation has  ripple effect when you press the button.
 
