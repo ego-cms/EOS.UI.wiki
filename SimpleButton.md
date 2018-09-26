@@ -54,6 +54,7 @@ For Android platform, there are two ways to add SimpleButton to the layout: to t
 Sample for creating SimpleButton in code behind for Android:
 ```C#
 var simpleButton = new SimpleButton(Context);
+simpleButton.LayoutParameters = new ViewGroup.LayoutParams(ViewGroup.LayoutParams.WrapContent, ViewGroup.LayoutParams.WrapContent);
 simpleButton.Typeface =  Typeface.CreateFromAsset(Assets,"Fonts/Roboto.ttf");
 simpleButton.BackgroundColor = Color.Orange;
 simpleButton.DisabledBackgroundColor = Color.LightGray;
@@ -83,6 +84,7 @@ For iOS SimpleButton can be added from the .xib/storyboards files or from code b
 Sample for creating SimpleButton in code behind for IOS:
 ```C#
 var simpleButton = new SimpleButton();
+simpleButton.Frame = new CGRect(0, 0, 296, 48);
 simpleButton.BackgroundColor = UIColor.Orange;
 simpleButton.DisabledBackgroundColor = UIColor.LightGray;
 simpleButton.PressedBackgroundColor = UIColor.Blue;
