@@ -47,6 +47,7 @@ Sample for creating CircleProgress in axml markup for Android:
 Sample for creating CircleProgress in code behind for Android:
 ```C#
 var circleProgress = newCircleProgress(ApplicationContext);
+circleProgress.LayoutParameters = new ViewGroup.LayoutParams(ViewGroup.LayoutParams.WrapContent, ViewGroup.LayoutParams.WrapContent);
 circleProgress.Typeface =  Typeface.CreateFromAsset(Assets,"Fonts/Roboto.ttf");
 circleProgress.TextSize = 20;
 circleProgress.Color=Color.Blue;
@@ -62,7 +63,7 @@ For iOS CircleProgress can be added from the .xib/storyboards files or from code
 The sample for creating CircleProgress in code behind for IOS:
 ```C#
 var circleProgress = new CircleProgress;
-circleProgress.Frame = new CGRect(containerView.Frame.Width / 2- circleProgress.Frame.Width / 2,
+circleProgress.Frame = new CGRect(0, 0, 48, 48);
 circleProgress.Font = UIFont.SystemFontOfSize(17);
 circleProgress.Color = UIColor.Blue;
 circleProgress.AlternativeColor = UIColor.Green;
