@@ -31,6 +31,7 @@ For Android platform, there are two ways to add BadgeLabel to the layout: to the
 The sample for creating BadgeLabel in code behind for Android:
 ```C#
 var label = new BadgeLabel(this.Context);
+label.LayoutParameters = new ViewGroup.LayoutParams(ViewGroup.LayoutParams.WrapContent, ViewGroup.LayoutParams.WrapContent);
 label.TextSize = 15;
 label.LetterSpacing = 3;
 label.CornerRadius = 8;
@@ -51,6 +52,7 @@ For iOS Badge label can be added from the .xib/storyboards files or from code be
 The sample for creating BadgeLabel in code behind for IOS:
 ```C#
 var label = new BadgeLabel();
+label.Frame = new CGRect(0, 0, 20, 65);
 label.TextSize = 15;
 label.LetterSpacing = 3;
 label.CornerRadius = 8;
