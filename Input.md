@@ -57,6 +57,7 @@ For Android platform there are two ways to add Input to the layout: to the axml 
 Sample for creating Input in code behind for Android:
 ```C#
 var input = new Input(Context);
+input.LayoutParameters = new ViewGroup.LayoutParams(ViewGroup.LayoutParams.WrapContent, ViewGroup.LayoutParams.WrapContent);
 input.TextSize = 18;
 input.TextColor = Color.White;
 input.Hint = "placholder";
@@ -94,6 +95,7 @@ For iOS Input can be added from the .xib/storyboards files or from code behind.
 Sample for creating Input in code behind for IOS:
 ```C#
 var input = new Input();
+input.Frame = new CGRect(0, 0, 150, 56);
 input.TextSize = 18;
 input.TextColor = UIColor.White;
 input.Placeholder = "placholder";
