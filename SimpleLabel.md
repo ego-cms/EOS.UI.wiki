@@ -26,6 +26,7 @@ For Android platform, there are two ways to add SimpleLabel to the layout: to th
 The sample for creating BadgeLabel in code behind for Android:
 ```C#
 var simpleLabel = new SimpleLabel(Context);
+simpleLabel.LayoutParameters = new ViewGroup.LayoutParams(ViewGroup.LayoutParams.WrapContent, ViewGroup.LayoutParams.WrapContent);
 simpleLabel.TextSize = 15;
 simpleLabel.LetterSpacing = 3;
 simpleLabel.TextColor = Color.Red;
@@ -46,6 +47,7 @@ For iOS Simple label can be added from the .xib/storyboards files or from code b
 The sample for creating SimpleLabel in code behind for IOS:
 ```C#
 var simpleLabel = new SimpleLabel();
+simpleLabel.Frame = new CGRect(0, 0, 65, 20);
 simpleLabel.TextSize = 15;
 simpleLabel.LetterSpacing = 3;
 simpleLabel.FontStyle = new FontStyleItem() {
