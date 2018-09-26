@@ -18,6 +18,8 @@ FabProgress inherits from AppCompatImageButton/UIButton.
 **[ShadowConfig](../wiki/ShadowConfig) ShadowConfig** - this property responsible for button's shadow configuration.
 
 **bool InProgress** - shows status of the control.
+## Notes
+For correct displaying, width of control must be equal to its height.
 ## Usage
 ### Android
 
