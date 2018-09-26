@@ -27,7 +27,7 @@ Menu buttons moves by circle with center in center of main menu. Menu buttons ha
 ## Notes
 * Circle menu uses spring animation effects
 * There are only 6 physical buttons with caching for performance purpose
-* There is Lottie animation for hamburger button
+* There is [Lottie](https://github.com/martijn00/LottieXamarin) animation for hamburger button
 
 ## Limitations
 * The general circle menu should contain from 3 to 9 buttons
