@@ -33,6 +33,7 @@ Sample for creating FabProgress in axml markup for Android:
 Sample of customization FabProgress in code behind for Android:
 ```C#
 var fabProgress = new FabProgress(Context);
+fabProgress.LayoutParameters = new ViewGroup.LayoutParams(ViewGroup.LayoutParams.WrapContent, ViewGroup.LayoutParams.WrapContent);
 fabProgress.BackgroundColor = Color.Orange;
 fabProgress.DisabledBackgroundColor = Color.LightGray;
 fabProgress.PressedBackgroundColor = Color.Blue;
@@ -46,6 +47,7 @@ For iOS FabProgress can be added from the .xib/storyboards files or from code be
 The sample for creating FabProgress in code behind for IOS:
 ```C#
 var fabProgress = new FabProgress();
+fabProgress.Frame = new CGRect(0, 0, 52, 52);
 fabProgress.BackgroundColor = UIColor.Orange;
 fabProgress.DisabledBackgroundColor = UIColor.LightGray;
 fabProgress.PressedBackgroundColor = UIColor.Blue;
