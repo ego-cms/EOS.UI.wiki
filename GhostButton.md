@@ -37,6 +37,7 @@ For Android platform, there are two ways to add GhostButton to the layout: to th
 Sample for creating GhostButton in code behind for Android:
 ```C#
 var ghostButton = new GhostButton(Context);
+ghostButton.LayoutParameters = new ViewGroup.LayoutParams(ViewGroup.LayoutParams.WrapContent, ViewGroup.LayoutParams.WrapContent);
 ghostButton.TextSize = 15;
 ghostButton.LetterSpacing = 3;
 ghostButton.TextColor = Color.Red;
@@ -57,6 +58,7 @@ For iOS Ghost button can be added from the .xib/storyboards files or from code b
 Sample for creating GhostButton in code behind for IOS:
 ```C#
 var ghostButton = new GhostButton();
+ghostButton.Frame = new CGRect(0, 0, 88, 28);
 ghostButton.FontStyle = new FontStyleItem()
 {
     Color = ColorExtension.FromHex(brandPrimaryColor),
