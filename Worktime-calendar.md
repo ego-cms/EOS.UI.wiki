@@ -21,7 +21,7 @@ Type | Field | Description | Default value
 **![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color** | **CurrentDayTextColor** | Responsible for the text color for the current day. | #FFFFFF
 **![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color** | **DayEvenBackgroundColor** | Responsible for the background color of the even days. | #F6F6F6
 **![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color** | **ColorDividers** | Responsible for the color of the day and title dividers, for the current day. | #EAEAEA
-**IEnumerable<WorkTimeCalendarItem\>** | **Items** | Collection with schedule data for every working day. Must contain 7 days only, in other cases, you will see an exception. |
+**IEnumerable <WorkTimeCalendarItem\>** | **Items** | Collection with schedule data for every working day. Must contain 7 days only, in other cases, you will see an exception. |
 ### WorkTimeCalendarItem
 
 **TimeSpan StartTime** - time, when work should begin.
