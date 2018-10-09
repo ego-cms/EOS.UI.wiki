@@ -1,43 +1,27 @@
 Working week representation in calendar manner.
 
-![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/wiki_WorktimeDroid.gif)
+![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/wiki_WorktimeDroid.gif)
 
 Inherits from RecyclerView/UICollectionView.
 ## Customization fields
-
-**[FontStyleItem](../wiki/FontStyleItem) DayFontStyle** - responsible for day font customization.
-
-**[FontStyleItem](../wiki/FontStyleItem) TitleFontStyle** - responsible for title font customization.
-
-**[FontStyleItem](../wiki/FontStyleItem) CurrentDayFontStyle** - responsible for day font customization for current weekday.
-
-**DayOfWeek WeekStart** - responsible for the first working day.
-
-**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIFont 
-![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)TypeFace TitleFont** - responsible for the font of the day title.
-
-**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIColor 
-![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Color TitleColor** - responsible for the color of the day title.
-
-**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)float ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)int TitleTextSize** - responsible for the text size of the day title.
-
-**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIFont ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)TypeFace DayTextFont** - responsible for the text font, which will use for the time labels.
-
-**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)float ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)int DayTextSize** - responsible for the size of text, which will use for the time labels.
-
-**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIColor ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Color DayTextColor** - responsible for the color of text, which will use for the time labels.
-
-**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIColor ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Color CurrentDividerColor** - responsible for the color of text, which will use for the time labels.
-
-**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIColor ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Color CurrentDayBackgroundColor** - responsible for the background color of the current day.
-
-**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIColor ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Color CurrentDayTextColor** - responsible for the text color for the current day.
-
-**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIColor ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Color DayEvenBackgroundColor** - responsible for the background color of the even days.
-
-**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIColor ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Color ColorDividers** - responsible for the color of the day and title dividers, for the current day.
-
-**IEnumerable<WorkTimeCalendarItem> Items** - collection with schedule data for every working day. Must contain 7 days only, in other cases, you will see an exception.
+Type | Field | Description | Default value
+------------ | ------------ | ------------- | -------------
+**[FontStyleItem](../wiki/FontStyleItem)** | **DayFontStyle** | Responsible for day font customization. |
+**[FontStyleItem](../wiki/FontStyleItem)** | **TitleFontStyle** | Responsible for title font customization. | 
+**[FontStyleItem](../wiki/FontStyleItem)** | **CurrentDayFontStyle** | Responsible for day font customization for current weekday. | 
+**WeekStartEnum** | **WeekStart** | Responsible for the first working day. | Sunday
+**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIFont<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)TypeFace** | **TitleFont** | Responsible for the font of the day title. | ![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)System<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Roboto bold
+**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color** | **TitleColor** | Responsible for the color of the day title. | #343334
+**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)float<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)int** | **TitleTextSize** | Responsible for the text size of the day title. | 13
+**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIFont<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)TypeFace** | **DayTextFont** | Responsible for the text font, which will use for the time labels. | ![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)System<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Roboto bold
+**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)float<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)int** | **DayTextSize** | Responsible for the size of text, which will use for the time labels. | 11
+**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color** | **DayTextColor** | Responsible for the color of text, which will use for the time labels. | #777677
+**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color** | **CurrentDividerColor** | Responsible for the color of text, which will use for the time labels. | #EAEAEA
+**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color** | **CurrentDayBackgroundColor** | Responsible for the background color of the current day. | #3C6DF0
+**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color** | **CurrentDayTextColor** | Responsible for the text color for the current day. | #FFFFFF
+**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color** | **DayEvenBackgroundColor** | Responsible for the background color of the even days. | #F6F6F6
+**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color** | **ColorDividers** | Responsible for the color of the day and title dividers, for the current day. | #EAEAEA
+**IEnumerable<WorkTimeCalendarItem\>** | **Items** | Collection with schedule data for every working day. Must contain 7 days only, in other cases, you will see an exception. |
 ### WorkTimeCalendarItem
 
 **TimeSpan StartTime** - time, when work should begin.
