@@ -5,15 +5,13 @@ Inherits from FrameLayout/UIView.
 
 ## Customization fields
 
-**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIColor ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Color UnfocusedBackgroundColor** - this property responsible for button's background color in regular state.
-
-**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIColor ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Color FocusedBackgroundColor** - this property responsible for button's background color in pressed state.
-
-**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIColor ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Color UnfocusedIconColor** - this property responsible for button's icon color in regular state.
-
-**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIColor ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Color FocusedIconColor** - this property responsible for button's icon color in pressed state.
-
-**List<CircleMenuItemModel> CircleMenuItems** - this property contains sequence of models for buttons.
+Type | Field | Description | Default value
+------------ | ------------ | ------------- | -------------
+**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Color** | **UnfocusedBackgroundColor** | Responsible for button's background color in regular state. | #FFFFFF
+**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Color** | **FocusedBackgroundColor** | Responsible for button's background color in pressed state. | #3C6DF0
+**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Color** | **UnfocusedIconColor** | Responsible for button's icon color in regular state. | #343334
+**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Color** | **FocusedIconColor** | Responsible for button's icon color in pressed state. | #FFFFFF
+**List<CircleMenuItemModel\>** | **CircleMenuItems** | Contains sequence of models for buttons.
 ## Methods
 **![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)void Attach(UIViewController viewController)** - add menu to the bottom right corner of the view for current viewController.
 
