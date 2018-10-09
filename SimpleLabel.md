@@ -1,23 +1,17 @@
 Label which supports customization.
 
-![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/wiki_SimpleLabelDroid.gif)
+![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/wiki_SimpleLabelDroid.gif)
 
 Inherits from AppCompatTextView/UILabel.
 
 ## Customization fields
-
-**[FontStyleItem](../wiki/FontStyleItem) FontStyle** - responsible for font customization.
-
-![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)**UIFont Font** - responsible for label's title font.
-
-![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)**Typeface Typeface** - responsible for label's title font.
-
-**float LetterSpacing** – is a new property for iOS platform and overridden for Android platform. It is responsible for label's text letters spacing.
-
-**float TextSize** - is a new property for iOS platform and overridden for Android platform. It is responsible for label title text size.
-
-**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIColor 
-![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Color TextColor** - is a new property for Android platform and overridden for iOS platform. It is responsible for label text color.
+Type | Field | Description | Default value
+------------ | ------------ | ------------- | -------------
+**[FontStyleItem](../wiki/FontStyleItem)** | **FontStyle** | Responsible for font customization. |
+![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)**UIFont<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Typeface** | ![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)**Font<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Typeface** | Responsible for label's title font. | ![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)System<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Roboto bold
+**float** | **LetterSpacing** | Responsible for label's text letters spacing. |  -0.0046
+**float** | **TextSize** | Responsible for label title text size. | 13
+**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)**UIColor<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color** | **TextColor** | Responsible for label text color. | #3C6DF0
 ## Usage
 ### Android
 
