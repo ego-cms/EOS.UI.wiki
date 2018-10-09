@@ -5,25 +5,17 @@ Circle ProgressBar control with percentage underneath.
 Inherits from LinearLayout/UIView.
 ## Customization fields
 
-**[FontStyleItem](../wiki/FontStyleItem) FontStyle** - responsible for font customization.
-
-**int Progress**  - progress percents. Shows progress percentage. Should be fron 0 to 100. After setting 100, shows checkmark icon.
-
-![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)**UIFont Font** - responsible for font percent's label.
-
-![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)**Typeface Typeface** - responsible for font percent's label.
-
-**float TextSize**  - responsible for percen't label text size.
-
-**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIColor ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Color Color** - it's main color of the control, this color will be applied to progress ring and percent's text.
-
-**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIColor ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Color AlternativeColor** - solid color of checkmark circle.
-
-**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIColor ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Color FillColor** - color for unfilled progress ring.
-
-**bool ShowProgress** - sets visibility of percent's label. True is default.
-
-**bool InProgress** - indicates status of the control.
+Type | Field | Description | Default value
+------------ | ------------ | ------------- | -------------
+**[FontStyleItem](../wiki/FontStyleItem)** | **FontStyle** | responsible for font customization. |
+**int** | **Progress**  | Progress percents. Shows progress percentage. Should be fron 0 to 100. After setting 100, shows checkmark icon. | 0
+![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)**UIFont<br/>![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Typeface** | **![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)Font<br/>![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Typeface** | Responsible for font percent's label. | ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)System<br/>![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Roboto bold
+**float** | **TextSize** | Responsible for percen't label text size. | 11
+**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Color** | **Color** | It's main color of the control, this color will be applied to progress ring and percent's text. | #3C6DF0
+**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Color** | **AlternativeColor** | Solid color of checkmark circle. | #3C6DF0
+**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Color** | **FillColor** | Color for unfilled progress ring. | #EAEAEA
+**bool** | **ShowProgress** | Sets visibility of percent's label. | true
+**bool** | **InProgress** | Indicates status of the control. | false
 ### Events
 
 **Started** - raised, after user's click, when user starts or resume loading;
