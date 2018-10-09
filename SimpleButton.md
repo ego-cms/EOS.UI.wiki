@@ -2,38 +2,29 @@ Button with built-in progress state. Customization can be carried out for normal
 
 | iOS | Android |
 :-: | :-:
-![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/wiki_SimpleButtonIos.gif) | ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/wiki_SimpleButtonDroid.gif)
-![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/wiki_CTAButtonIos.gif) | ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/wiki_CTAButtonDroid.gif)
+![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/wiki_SimpleButtonIos.gif) | ![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/wiki_SimpleButtonDroid.gif)
+![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/wiki_CTAButtonIos.gif) | ![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/wiki_CTAButtonDroid.gif)
 
 Android implementation has  ripple effect when you press the button.
 
 Inherits from AppCompatButton/UIButton
 
 ## Customization fields
+Type | Field | Description | Default value
+------------ | ------------ | ------------- | -------------
+**[FontStyleItem](../wiki/FontStyleItem)** | **FontStyle** | Responsible for font customization. | 
+![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)**UIFont<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Typeface** | ![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)**Font<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Typeface** | Responsible for buttons title font. | ![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)System<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Roboto medium
+**float** | **LetterSpacing** | Responsible for buttons title letter spacing. | -0.0125f
+**float** | **TextSize** | Responsible for buttons title text size. | 16
+**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color** | **TextColor** | Responsible for buttons title text color in normal state. | #FFFFFF
+**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color** | **DisabledTextColor** | Responsible for buttons title text color in disabled state. | #C0BFC0
+**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color** | **BackgroundColor** | Responsible for buttons background color in normal state. | #3C6DF0
+**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color** | **DisabledBackgroundColor** | esponsible for buttons background color in disabled state. | #EAEAEA
+**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color** | **PressedBackgroundColor** | Responsible for buttons background color in pressed state. Android will add 0.5 alpha to selected ripple color and blend it with button's background color. | #3151B7
 
-**[FontStyleItem](../wiki/FontStyleItem) FontStyle** -  responsible for font customization.
+![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)**Color** | **RippleColor** | Responsible for button's ripple color. Android will add 0.5 alpha to selected ripple color and blend it with button's background color. | #3151B7
 
-![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)**UIFont Font** - is overridden native property, which is responsible for buttons title font.
-
-![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)**Typeface Typeface** - is overridden native property, which is responsible for buttons title font.
-
-**float LetterSpacing** – is new property for IOS platform and overridden for Android platform. It is responsible for buttons title letter spacing. 
-
-**float TextSize** -  is new property for IOS platform and overridden for Android platform. It is responsible for buttons title text size.
-
-**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIColor ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Color TextColor** - responsible for buttons title text color in normal state.
-
-**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIColor ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Color DisabledTextColor** - responsible for buttons title text color in disabled state.
-
-**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIColor ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Color BackgroundColor** - is new property for Android platform and overridden property for IOS platform .  It is responsible for buttons background color in normal state.
-
-**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIColor ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Color DisabledBackgroundColor** - is new property for both platforms.  It is responsible for buttons background color in disabled state.
-
-**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIColor ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Color PressedBackgroundColor** - is new property for both platforms.  It is responsible for buttons background color in pressed state. Android will add 0.5 alpha to selected ripple color and blend it with button's background color.
-
-![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)**Color RippleColor** - responsible for button's ripple color. Android will add 0.5 alpha to selected ripple color and blend it with button's background color.
-
-**[ShadowConfig](../ShadowConfig) ShadowConfig** - responsible for button's shadow configuration. For android, it changes only elevation and translationz property. iOS change shadow layer.
+**[ShadowConfig](../ShadowConfig)** | **ShadowConfig** | Responsible for button's shadow configuration. For android, it changes only elevation and translationz property. iOS change shadow layer. | 
 ## Methods
 
 void StartProgressAnimation() - starts preloader animation
