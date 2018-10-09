@@ -1,29 +1,18 @@
 It's a label control, that has colored background.
 
-![Badge Label](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/wiki_BadgeDroid.gif)
+![Badge Label](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/wiki_BadgeDroid.gif)
 
 Inherits from AppCompatTextView/UILabel.
 ## Customization fields
-**[FontStyleItem](../wiki/FontStyleItem) FontStyle** - responsible for font customization.
-
-![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)**UIFont Font** - is overridden native property, which is responsible for label's text font.
-
-![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)**Typeface Typeface** - is overridden native property, which is responsible for label's text font.
-
-**float LetterSpacing** – is a new property for IOS platform and overridden for Android platform. It is responsible for label's text letters spacing.
-
-**float TextSize** -  is a new property for IOS platform and overridden for Android platform. It is responsible for label title text size.
-
-![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)**UIColor TextColor** - overridden property, responsible for label text color.
-
-![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)**Color TextColor** - respo### nsible for label text color.
-
-**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)int![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)float CornerRadius** - set corner radius for the background.
-
-**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIColor BackgroundColor** - overridden property, responsible for background color of the badge label.
-
-**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Color BackgroundColor** - responsible for background color of the badge label.
-
+Type | Field | Description | Default value
+------------ | ------------ | ------------- | -------------
+**[FontStyleItem](../wiki/FontStyleItem)** | **FontStyle** | Responsible for font customization. |
+![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)**UIFont<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Typeface** | ![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)**Font<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Typeface** | Responsible for label's text font. | ![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)System<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Roboto bold
+**float** | **LetterSpacing** | Responsible for label's text letters spacing. | -0.0046
+**float** | **TextSize** |  Responsible for label title text size. | 13
+![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)**UIColor<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color** | **TextColor** | Responsible for label text color. | #FFFFFF
+![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)**int<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)float** | **CornerRadius** | Set corner radius for the background. | 4
+![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)**UIColor<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color** | **BackgroundColor** | Responsible for background color of the badge label. | #3C6DF0
 ## Usage
 ### Android
 For Android platform, there are two ways to add BadgeLabel to the layout: to the axml markup file or from the code behind.
