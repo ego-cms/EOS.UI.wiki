@@ -1,28 +1,19 @@
 Button with no background.
 
-![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/wiki_GhostButtonDroid.gif)
+![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/wiki_GhostButtonDroid.gif)
 
 GhostButton inherits from AppCompatButton/UIButton.
 ## Customization fields
 
-**[FontStyleItem](../wiki/FontStyleItem) FontStyle** - responsible for font customization for enabled button state.
-
-![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)**UIFont Font** - responsible for button's title font.
-
-![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)**Typeface Typeface** - responsible for button's title font.
-
-**float LetterSpacing** – is new property for iOS platform and overridden for Android platform. It is responsible for buttons title letters spacing.
-
-**float TextSize** -  is new property for iOS platform and overridden for Android platform. It is responsible for buttons title text size.
-
-**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIColor 
-![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Color TextColor** - responsible for buttons title text color in normal state.
-
-**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIColor 
-![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Color DisabledTextColor** - responsible for buttons title text color in disabled state.
-
-**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIColor 
-![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Color RippleColor** - responsible for button's ripple color.
+Type | Field | Description | Default value
+------------ | ------------ | ------------- | -------------
+**[FontStyleItem](../wiki/FontStyleItem)** | **FontStyle** | Responsible for font customization for enabled button state. |
+![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)**UIFont<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Typeface** | ![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)**Font<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Typeface** | Responsible for button's title font. | ![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)System<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Roboto bold
+**float** | **LetterSpacing** | Responsible for buttons title letters spacing. | -0.0046f
+**float** | **TextSize** | Responsible for buttons title text size. | 13
+**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color** | **TextColor** | Responsible for buttons title text color in normal state. | #3C6DF0 
+**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color** | **DisabledTextColor** | Responsible for buttons title text color in disabled state. | #C0BFC0
+**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color** | **RippleColor** | Responsible for button's ripple color. | #293C6DF0
 ## Notes
 
 * has a ripple effect when you press the button.
