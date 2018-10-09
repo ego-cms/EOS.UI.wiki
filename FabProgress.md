@@ -1,23 +1,19 @@
 Round button which has progress functionality. Doesn't use classic FAB concept, despite it's naming.
 
-![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/wiki_FabProgressDroid.gif)
+![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/wiki_FabProgressDroid.gif)
 
 FabProgress inherits from AppCompatImageButton/UIButton.
 ## Customization fields
 
-**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIImage ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Drawable Image** - icon, which will be displayed on FabProgress button.
-
-**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIImage ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Drawable PreloaderImage** - icon, which will be displayed on FabProgress button, after user tapped it.
-
-**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIColor ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Color BackgroundColor** - is new property for Android platform and overridden property for IOS platform.  Responsible for button's background color in normal state.
-
-**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIColor ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Color DisabledBackgroundColor** - responsible for button's background color in disabled state.
-
-**![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIColor ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Color PressedBackgroundColor** - responsible for button's background color in pressed state.
-
-**[ShadowConfig](../wiki/ShadowConfig) ShadowConfig** - this property responsible for button's shadow configuration.
-
-**bool InProgress** - shows status of the control.
+Type | Field | Description | Default value
+------------ | ------------ | ------------- | -------------
+**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIImage<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Drawable** | **Image** | Icon, which will be displayed on FabProgress button. |
+**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIImage<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Drawable** | **PreloaderImage** } Icon, which will be displayed on FabProgress button, after user tapped it. |
+**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color** | **BackgroundColor** | Responsible for button's background color in normal state. | #3C6DF0
+**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color** | **DisabledBackgroundColor** | Responsible for button's background color in disabled state. | #EAEAEA
+**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color** | **PressedBackgroundColor** | Responsible for button's background color in pressed state. | #3151B7
+**[ShadowConfig](../wiki/ShadowConfig)** | **ShadowConfig** | Responsible for button's shadow configuration. |
+**bool** | **InProgress** | Shows status of the control. | false
 ## Notes
 For correct displaying, width of control must be equal to its height.
 ## Usage
