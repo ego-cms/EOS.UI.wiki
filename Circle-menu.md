@@ -11,7 +11,7 @@ Type | Field | Description | Default value
 **![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Color** | **FocusedBackgroundColor** | Responsible for button's background color in pressed state. | #3C6DF0
 **![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Color** | **UnfocusedIconColor** | Responsible for button's icon color in regular state. | #343334
 **![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Color** | **FocusedIconColor** | Responsible for button's icon color in pressed state. | #FFFFFF
-**List<CircleMenuItemModel\>** | **CircleMenuItems** | Contains sequence of models for buttons.
+**List <CircleMenuItemModel\>** | **CircleMenuItems** | Contains sequence of models for buttons.
 ## Methods
 **![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)void Attach(UIViewController viewController)** - add menu to the bottom right corner of the view for current viewController.
 
