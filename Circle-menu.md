@@ -1,6 +1,8 @@
 This is simple menu that contains buttons that are arranged in a circle one by one. It supports left/right/up/down swipes. 
 Inherits from FrameLayout/UIView.
 
+![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/wiki_CircleMenu.gif)
+
 ## Customization fields
 
 **![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/iOS_icon_black.png)UIColor ![](https://github.com/ego-cms/Resources/blob/master/EOSUI_images/Android_icon.png)Color UnfocusedBackgroundColor** - this property responsible for button's background color in regular state.
