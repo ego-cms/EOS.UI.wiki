@@ -5,42 +5,26 @@ Simple header for UITableView/RecyclerView, which has action to execute.
 Inherits from RecyclerView.ViewHolder/UITableViewHeaderFooterView.
 
 ## Customization fields
-
-**[FontStyleItem](../wiki/FontStyleItem) TitleFontStyle** - responsible for font customization for section title.
-
-**[FontStyleItem](../wiki/FontStyleItem) ButtonFontStyle** - responsible for font customization for button.
-
-**string SectionName** - responsible for title of section name.
-
-**string ButtonText** - responsible for title of action
-
-**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor ![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color BackgroundColor** - responsible for section background color.
-
-**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor ![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color SectionNameColor** - responsible for section name text color.
-
-**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor ![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color ButtonNameColor** - responsible for action text color.
-
-**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIFont ![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Typeface SectionNameFont** - responsible for section name text font.
-
-**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIFont ![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Typeface ButtonNameFont** - responsible for action text font.
-
-**bool HasBorder** - responsible for section border visibility.
-
-**int BorderWidth** - responsible for section border width.
-
-**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor ![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color BorderColor** - responsible for section border color.
-
-**float SectionTextSize** - responsible for section name text size.
-
-**float ButtonTextSize** - responsible for action name text size.
-
-**float SectionTextLetterSpacing** – responsible for section name text letters spacing.
-
-**float ButtonTextLetterSpacing** – responsible for action name text letters spacing.
-
-**void SetPaddings** – accepts top, bottom, left, right paddings. It is responsible for Section paddings.
-
-**bool HasButton** - responsible for action visibility.
+Type | Field | Description | Default value
+------------ | ------------ | ------------- | -------------
+**[FontStyleItem](../wiki/FontStyleItem)** | **TitleFontStyle** | Responsible for font customization for section title. |
+**[FontStyleItem](../wiki/FontStyleItem)** | **ButtonFontStyle** | Responsible for font customization for button. |
+**string** | **SectionName** | Responsible for title of section name. | Light section
+**string** | **ButtonText** | Responsible for title of action | View all
+**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color** | **BackgroundColor** | Responsible for section background color. | #F6F6F6
+**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color** | **SectionNameColor** | Responsible for section name text color. | #777677
+**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color** | **ButtonNameColor** | Responsible for action text color. | #3C6DF0
+**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIFont<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Typeface** | **SectionNameFont** | Responsible for section name text font. | ![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)System<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Roboto bold
+**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIFont<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Typeface** | **ButtonNameFont** | Responsible for action text font. | ![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)System<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Roboto bold
+**bool** | **HasBorder** | Responsible for section border visibility. | true
+**int** | **BorderWidth** | Responsible for section border width. | 2
+**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color** | **BorderColor** | Responsible for section border color. | #EAEAEA
+**float** | **SectionTextSize** | Responsible for section name text size. | 13
+**float** | **ButtonTextSize** | Responsible for action name text size. | 13
+**float** | **SectionTextLetterSpacing** | Responsible for section name text letters spacing. | -0.6
+**float** | **ButtonTextLetterSpacing** | Responsible for action name text letters spacing. | -0.6
+**void** | **SetPaddings** | accepts top, bottom, left, right paddings. It is responsible for Section paddings. | 16 10 16 10
+**bool** | **HasButton** | Responsible for action visibility. | true
 ## Notes
 
 You must control header height in UITableSource for iOS, if you want to use large font and paddings, you may face text overlaps section control. In that case you must recalculate needed header height in your UITableSource.
