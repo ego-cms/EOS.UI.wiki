@@ -132,6 +132,7 @@ public override UIView GetViewForHeader(UITableView tableView, nint section)
 }
 ```
 If you will change [SectionModel](../wiki/SectionModel) property values you should call ReloadData() method on UITableViewSource for sets it's changes.
+
 For automatic height calculation you should use this lines:
 ```C#
 _tableView.EstimatedSectionHeaderHeight = 1;
