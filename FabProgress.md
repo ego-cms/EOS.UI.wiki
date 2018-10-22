@@ -12,8 +12,13 @@ Type | Field | Description | Default value
 **![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color** | **BackgroundColor** | Responsible for button's background color in normal state. | #3C6DF0
 **![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color** | **DisabledBackgroundColor** | Responsible for button's background color in disabled state. | #EAEAEA
 **![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color** | **PressedBackgroundColor** | Responsible for button's background color in pressed state. | #3151B7
-**[ShadowConfig](../wiki/ShadowConfig)** | **ShadowConfig** | Responsible for button's shadow configuration. |
+**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color** | **DisabledImageColor** | Responsible for button's icon color in the disabled state. | #C0BFC0
+**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color** | **EnabledImageColor** | Responsible for button's icon color in the enabled state. | #FFFFFF
 **bool** | **InProgress** | Shows status of the control. | false
+**[ShadowConfig](../wiki/ShadowConfig)** | **ShadowConfig** | Responsible for button's shadow configuration. |
+**string** | **LottieAnimationKey** | Sets resource key for the animation. | false
+**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)LOTAnimationView** | **LottieAnimation** | Gets a Lottie view, which was set from LottieAnimationKey 
+**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)LottieDrawable** | **LottieAnimation** | Responsible for lottie animation, including animation which was set by LottieAnimationKey. | 
 ## Notes
 For correct displaying, width of control must be equal to its height.
 ## Usage
