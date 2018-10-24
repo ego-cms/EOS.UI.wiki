@@ -1,0 +1,3 @@
+Main feature of EOS custom controls and components is theme support. You can choose Light or Dark theme using EOSThemeProvider singleton. Most of control's/components properties are defined by theme. The main differences between EOS themes in color palette.
+
+For supporting visual differences in single control within same theme, there we are introducing EOSStyle. Style supports same properties as theme does. When control is trying to decide how it will look like, style's properties has top priority. If style doesn't set, or doesn't have needed property, theme comes into play.
