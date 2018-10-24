@@ -1,4 +1,10 @@
 ## [Home](../wiki/Home)
+## Themes
+#### [EOS themes](../wiki/EOS-themes)
+#### [IEOSThemeProvider](../wiki/IEOSThemeProvider)
+#### [IEOSTheme](../wiki/IEOSTheme)
+#### [IEOSStyle](../wiki/IEOSStyle)
+#### [IEOSThemeControl](../wiki/IEOSThemeControl)
 ## Controls
 #### [Simple Button](../wiki/SimpleButton)
 #### [Ghost Button](../wiki/GhostButton)
