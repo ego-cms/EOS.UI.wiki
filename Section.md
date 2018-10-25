@@ -9,20 +9,20 @@ Type | Field | Description | Default value
 ------------ | ------------ | ------------- | -------------
 **[FontStyleItem](../wiki/FontStyleItem)** | **TitleFontStyle** | Responsible for font customization for section title. |
 **[FontStyleItem](../wiki/FontStyleItem)** | **ButtonFontStyle** | Responsible for font customization for button. |
-**string** | **SectionName** | Responsible for title of section name. | Light section
+**string** | **SectionText** | Responsible for title of section name. | Light section
 **string** | **ButtonText** | Responsible for title of action | View all
 **![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color** | **BackgroundColor** | Responsible for section background color. | #F6F6F6
-**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color** | **SectionNameColor** | Responsible for section name text color. | #777677
-**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color** | **ButtonNameColor** | Responsible for action text color. | #3C6DF0
-**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIFont<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Typeface** | **SectionNameFont** | Responsible for section name text font. | ![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)System<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Roboto bold
-**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIFont<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Typeface** | **ButtonNameFont** | Responsible for action text font. | ![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)System<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Roboto bold
+**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color** | **SectionTextColor** | Responsible for section name text color. | #777677
+**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color** | **ButtonTextColor** | Responsible for action text color. | #3C6DF0
+**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIFont<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Typeface** | **SectionTextFont** | Responsible for section name text font. | ![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)System<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Roboto bold
+**![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIFont<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Typeface** | **ButtonTextFont** | Responsible for action text font. | ![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)System<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Roboto bold
 **bool** | **HasBorder** | Responsible for section border visibility. | true
 **int** | **BorderWidth** | Responsible for section border width. | 2
 **![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/iOS_icon_black.png)UIColor<br/>![](https://rawgithub.com/ego-cms/Resources/master/EOSUI_images/Android_icon.png)Color** | **BorderColor** | Responsible for section border color. | #EAEAEA
 **float** | **SectionTextSize** | Responsible for section name text size. | 13
-**float** | **ButtonTextSize** | Responsible for action name text size. | 13
+**float** | **ButtonTextSize** | Responsible for action text size. | 13
 **float** | **SectionTextLetterSpacing** | Responsible for section name text letters spacing. | -0.6
-**float** | **ButtonTextLetterSpacing** | Responsible for action name text letters spacing. | -0.6
+**float** | **ButtonTextLetterSpacing** | Responsible for action text letters spacing. | -0.6
 **void** | **SetPaddings** | accepts top, bottom, left, right paddings. It is responsible for Section paddings. | 16 10 16 10
 **bool** | **HasButton** | Responsible for action visibility. | true
 ## Notes
