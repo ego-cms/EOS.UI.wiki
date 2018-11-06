@@ -56,7 +56,7 @@ Sample for creating WorkTime in .axml markup for Android:
 ```
 ### iOS
 
-For iOS WorktimeCalendar can be added only from the .xib/storyboards files.
+For iOS WorktimeCalendar can be added from the .xib/storyboards files or from code behind.
 
 The sample for creating WorktimeCalendar in code behind for IOS:
 ```C#
