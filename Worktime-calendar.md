@@ -56,6 +56,16 @@ Sample for creating WorkTime in .axml markup for Android:
 ```
 ### iOS
 
-For iOS WorktimeCalendar can be added only from the .xib/storyboards files. Adding control through code behind doesn't work at the moment.
+For iOS WorktimeCalendar can be added only from the .xib/storyboards files.
+
+The sample for creating WorktimeCalendar in code behind for IOS:
+```C#
+var worktimeCalendar = new WorkTimeCalendarCollection(new CoreGraphics.CGRect(0, 0, UIScreen.MainScreen.Bounds.Width, 320));
+var dataSource = CreateSchedule();
+var _source = (WorkTimeCalendarCollectionSource)worktimeCalendar.Source;
+_source.CalendarModel.Items = dataSource;
+worktimeCalendar.Source = _source;
+View.AddSubview(worktimeCalendar);
+```
 
 For work simplifying of WorkTimeCalendar customization, you can find WorkTimeCalendarModel class in the EOS.UI.iOS/Models namespace. This class includes all customization fields and inherits  IEOSThemeControl. You should use this class for any customization. Also, you can find WorkTimeCalendarCollectionSource it's our own collection source which adapted for using WorkTimeCalendarModel. WorkTimeCalendarCollectionSource contains WorkTimeCalendarModel in CalendarModel Field.
