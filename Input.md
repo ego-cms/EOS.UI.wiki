@@ -69,6 +69,17 @@ input.TextChanged += (s, e) =>
 };
 ```
 **Note:** For customization Font/Typeface you should add file with custom font to resources.
+**Note:** Since Input inherited from AppCompatEditText, there can be issues with adding to Activity class. You should use AppCompatActivity instead. If for some reasons, you need to keep Activity as context, just add to layout:
+```XML
+<EOS.UI.Droid.Controls.Input
+    ...
+    android:theme="@style/Theme.AppCompat" //or whatever theme you want
+    .../>
+```
+Same with creation from code:
+```C#
+var input = new Input(new ContextThemeWrapper(this, Resource.Style.Theme_AppCompat));
+```
 ### iOS
 
 For iOS Input can be added from the .xib/storyboards files or from code behind.
